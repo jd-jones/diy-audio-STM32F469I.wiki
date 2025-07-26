@@ -4,3 +4,5 @@ Hardware documentation:
 - STM32F469xx datasheet: [stm32f469ni.pdf](https://github.com/user-attachments/files/21337238/stm32f469ni.pdf)
 - STM32F469xx reference manual: [rm0386-stm32f469xx-and-stm32f479xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf](https://github.com/user-attachments/files/21337242/rm0386-stm32f469xx-and-stm32f479xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf)
 
+Software documentation:
+- STM32F4 HAL and low-level driver user manual: [um1725](https://github.com/user-attachments/files/21450403/STM32F4_HAL.pdf)

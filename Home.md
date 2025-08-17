@@ -1,8 +1,9 @@
-Development blog:
+### Development blog
 - [Project background](https://github.com/jd-jones/diy-audio-STM32F469I/wiki/Project-background)
 - [I2S with Zephyr](https://github.com/jd-jones/diy-audio-STM32F469I/wiki/I2S-with-Zephyr)
 
 ***
+
 ### Documentation
 Hardware documentation:
 - 32F469IDISCOVERY user manual: [dm00218846.pdf](https://github.com/user-attachments/files/21337234/dm00218846.pdf)

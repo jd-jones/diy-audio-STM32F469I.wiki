@@ -1,6 +1,6 @@
 Development blog:
 - [Project background](https://github.com/jd-jones/diy-audio-STM32F469I/wiki/Project-background)
-- [Integrating the stm32f469i's SAI module with Zephyr's I2S subsystem](https://github.com/jd-jones/diy-audio-STM32F469I/wiki/Implementing-a-driver-for-Zephyr's-I2S-subsystem)
+- [I2S with Zephyr](https://github.com/jd-jones/diy-audio-STM32F469I/wiki/I2S-with-Zephyr)
 
 ***
 ### Documentation

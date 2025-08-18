@@ -19,3 +19,14 @@ Zephyr has an I2S driver that is compatible with F4 devices (`st,stm32-i2s`). It
 
 The `st,stm32-sai` driver is implemented in [`zephyr/drivers/i2s/i2s_stm32_sai.c`](https://github.com/zephyrproject-rtos/zephyr/blob/1cb0b6a7ffa5f76daa873ec4345e8fe35380c5b3/drivers/i2s/i2s_stm32_sai.c). The toplevel entrypoints to Zephyr are the definition of the API and the device initialization function. The driver also implements `HAL_SAI_RxCpltCallback` and `HAL_SAI_TxCpltCallback`, which are required by ST's SAI HAL API (refer to UM1725 Section 59.2 from ST, linked in the wiki homepage).
 
+Required by Zephyr (downstream/OS):
+- `I2S_STM32_SAI_INIT`
+- `i2s_stm32_sai_configure`
+- `i2s_stm32_sai_trigger`
+- `i2s_stm32_sai_write`
+- `i2s_stm32_sai_read`
+
+Required by ST HAL (upstream/hardware):
+- `HAL_SAI_RxCpltCallback`
+- `HAL_SAI_TxCpltCallback`
+

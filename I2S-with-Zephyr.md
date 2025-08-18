@@ -9,6 +9,12 @@ Zephyr provides a high-level [API](https://docs.zephyrproject.org/latest/doxygen
 6. Call `i2s_write` on the remaining blocks in the memory slab.
 7. When all the blocks have been transmitted, call `i2s_trigger(dev_i2s, I2S_DIR_TX, I2S_TRIGGER_DRAIN)` to drain the I2S transmit queue.
 
-### Writing a driver that implements Zephyr's I2S API
+### Integrating the stm32f469i development board with Zephyr's I2S API
 
-todo
+The stm32f469i's onboard MCU has multiple I2S modules and one SAI (serial audio interface) module. The SAI module is more general than the I2S because it is also compatible with the AC'97 and S/PDIF audio standards. On the stm32f469i, the audio codec's input is connected to the output of the SAI module (TODO: which actual pins are connected?).
+
+Zephyr has an I2S driver that is compatible with F4 devices (`st,stm32-i2s`). It also has an SAI driver (`st,stm32-sai`), but this is only compatible with H7 devices.
+
+#### STM32 SAI driver overview
+
+The `st,stm32-sai` driver is implemented in `zephyr/drivers/i2s/i2s_stm32_sai.c`. The toplevel entrypoints are the definition of the API and the device initialization function.
